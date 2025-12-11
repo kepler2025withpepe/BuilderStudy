@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Builder/Builder.csproj" Id="f9d365c3-eeb6-44f3-be8a-1e3431bf4b89" />
+  <Project Path="ClassLibrary1/ClassLibrary1.csproj" Id="373fd4ad-72ea-4695-a903-11e7836477a4" />
+  <Project Path="反射/反射.csproj" Id="a0368cb5-9a39-424e-8b7d-9d48fc2b2ea9" />
+  <Project Path="多脚本文件/多脚本文件.csproj" />
+</Solution>
